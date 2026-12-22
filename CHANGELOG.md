@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-s3-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#15](https://github.com/compliance-framework/plugin-aws-s3-policies/issues/15)) ([2fde05c](https://github.com/compliance-framework/plugin-aws-s3-policies/commit/2fde05cb4229854151a0f737021d8d22159e0e23))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-s3-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
